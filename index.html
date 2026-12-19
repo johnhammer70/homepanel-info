@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HomePanel | Smart Home Dashboard</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #10151d;
+        color: #e8edf5;
+        font-family: Arial, sans-serif;
+        line-height: 1.8;
+    }
+
+    header {
+        padding: 70px 20px;
+        text-align: center;
+        background: linear-gradient(135deg, #18232f, #10151d);
+        border-bottom: 1px solid #293747;
+    }
+
+    h1 {
+        font-size: 48px;
+        margin: 0;
+        color: #42d9c8;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        color: #42d9c8;
+        font-size: 23px;
+    }
+
+    h3 {
+        color: #e8edf5;
+    }
+
+    .subtitle {
+        color: #9cabbc;
+        font-size: 18px;
+    }
+
+    main {
+        max-width: 950px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    section {
+        background: #19222e;
+        border: 1px solid #2a3848;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 25px;
+    }
+
+    nav {
+        margin-top: 25px;
+    }
+
+    nav a {
+        color: #42d9c8;
+        margin: 10px;
+        text-decoration: none;
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 20px;
+        background: #203d3d;
+        color: #42d9c8;
+        font-size: 13px;
+    }
+
+    footer {
+        text-align: center;
+        color: #8491a4;
+        padding: 30px;
+        font-size: 13px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HomePanel</h1>
+
+    <p class="subtitle">
+        Personal Smart Home Dashboard
+    </p>
+
+    <span class="badge">
+        Private · Non-commercial · Personal use
+    </span>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#terms">Terms and Conditions</a>
+        <a href="#privacy">Privacy Policy</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About HomePanel</h2>
+
+    <p>
+        HomePanel is a private, non-commercial smart home
+        dashboard running on a Raspberry Pi within a
+        private home network.
+    </p>
+
+    <p>
+        The application integrates personal smart home
+        devices, lighting, multimedia systems, network
+        monitoring and vehicle information.
+    </p>
+
+    <h3>Volvo Integration</h3>
+
+    <p>
+        The Volvo integration is intended to provide
+        access to the owner's own Volvo XC40, including:
+    </p>
+
+    <ul>
+        <li>Vehicle information and status</li>
+        <li>Fuel level and estimated driving range</li>
+        <li>Odometer information</li>
+        <li>Door and lock status</li>
+        <li>Parking climate control</li>
+        <li>Planned parking climate scheduling</li>
+    </ul>
+
+    <p>
+        HomePanel is not affiliated with or endorsed
+        by Volvo Cars.
+    </p>
+</section>
+
+<section id="terms">
+    <h2>Terms and Conditions</h2>
+
+    <p>Effective date: December 19, 2026</p>
+
+    <h3>Personal Use</h3>
+
+    <p>
+        HomePanel is intended exclusively for private,
+        personal and non-commercial use by the application
+        owner and authorized household members.
+    </p>
+
+    <h3>Authorized Access</h3>
+
+    <p>
+        Vehicle information and remote commands may only
+        be accessed with the vehicle owner's authorization
+        and in accordance with applicable Volvo Cars
+        API terms.
+    </p>
+
+    <h3>Availability</h3>
+
+    <p>
+        HomePanel is provided as is, without guarantees
+        regarding availability, accuracy or uninterrupted
+        operation.
+    </p>
+
+    <h3>Vehicle Safety</h3>
+
+    <p>
+        Vehicle functions must be used responsibly and
+        in accordance with the vehicle manufacturer's
+        instructions and applicable safety requirements.
+    </p>
+
+    <h3>Third-party Services</h3>
+
+    <p>
+        Integrated third-party services remain subject
+        to their respective terms and conditions.
+    </p>
+</section>
+
+<section id="privacy">
+    <h2>Privacy Policy</h2>
+
+    <p>Effective date: December 19, 2026</p>
+
+    <h3>Data Processing</h3>
+
+    <p>
+        HomePanel processes authorized smart home and
+        vehicle information for the purpose of displaying
+        information and controlling personal devices.
+    </p>
+
+    <h3>Data Storage</h3>
+
+    <p>
+        Application data and authentication credentials
+        are intended to be stored locally on the owner's
+        Raspberry Pi.
+    </p>
+
+    <h3>Data Sharing</h3>
+
+    <p>
+        HomePanel does not sell personal information
+        or provide vehicle data to advertisers.
+        Integrated services process requests according
+        to their own privacy policies.
+    </p>
+
+    <h3>Authentication</h3>
+
+    <p>
+        Volvo account authorization is intended to use
+        Volvo Cars' official OAuth authentication service.
+        HomePanel does not collect Volvo account passwords.
+    </p>
+
+    <h3>Data Removal</h3>
+
+    <p>
+        The application owner can remove locally stored
+        application data and authentication credentials
+        and revoke access through the relevant service
+        provider.
+    </p>
+
+    <h3>Public Website</h3>
+
+    <p>
+        This website provides application information only.
+        It does not provide access to the private HomePanel
+        dashboard or vehicle controls.
+        Website hosting is provided by GitHub Pages.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    © 2026 HomePanel · Private Smart Home Project
+</footer>
+
+</body>
+</html>
